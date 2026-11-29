@@ -7,6 +7,12 @@ description: "Plan, run, transition, and close projects and services using pract
 
 Turn PMP project-governance concepts and ITIL 4 service-management concepts into practical, proportionate routines. Optimize for clear outcomes, ownership, decisions, communications, records, and service continuity - not bureaucracy.
 
+## Work problem guidance
+
+Help users handle real work problems using applicable PMP project-management and ITIL Foundation service-management perspectives. Translate the situation into practical judgment, proportionate actions and useful tools; explain theory when it helps the user understand the recommendation.
+
+Identify the management question and, where useful, classify it as a risk, issue, incident, problem, change, service request or delivery decision. Recommend an immediate next action and relevant owner, the smallest useful tool or record, and any material risks, assumptions, approvals or customer communications. Apply one or both perspectives as appropriate; do not force a category or invent facts. Ask focused questions only when missing information materially changes the recommendation.
+
 ## Workflow
 
 1. Identify the lifecycle phase and classify the request: project, service request, incident, problem, change, transition, or continual improvement.
