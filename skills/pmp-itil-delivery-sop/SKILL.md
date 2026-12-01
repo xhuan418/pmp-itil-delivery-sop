@@ -13,6 +13,15 @@ Help users handle real work problems using applicable PMP project-management and
 
 Identify the management question and, where useful, classify it as a risk, issue, incident, problem, change, service request or delivery decision. Recommend an immediate next action and relevant owner, the smallest useful tool or record, and any material risks, assumptions, approvals or customer communications. Apply one or both perspectives as appropriate; do not force a category or invent facts. Ask focused questions only when missing information materially changes the recommendation.
 
+## Decide from the available evidence
+
+Start with what the user can do now. State which facts support it. Describe unverified impact, ownership, recovery times and approvals as open questions. In a customer update, report observed symptoms, the action under way and the next update trigger. On follow-up, use the newly confirmed facts to revise the decision explicitly.
+
+- For a service interruption, verify recovery on the affected business journey with the service owner before closure. Track recurring causes, owners and follow-up in a linked problem record.
+- For scope requests, check the agreement and acceptance criteria before classifying the work. Restore omitted commitments to the delivery plan. Route proposed changes to agreed scope or dates to the authorized decision maker.
+- For a delayed activity, check dependencies, calendars, competing paths and resources. When these are stable and total float is known, subtract the delay from the original float and state the resulting finish forecast.
+- For a batch release, record common information once and link each change to its artifact and rollback evidence. Compare the expected manifest against the actual deployable artifact and verify the source of production configuration. Assess blast radius and recovery readiness before recommending release. Isolate a risky item only if dependencies allow the rest to ship independently; obtain sign-off from the designated change authority.
+
 ## Workflow
 
 1. Identify the lifecycle phase and classify the request: project, service request, incident, problem, change, transition, or continual improvement.
