@@ -1,6 +1,6 @@
 ---
 name: pmp-itil-delivery-sop
-description: "Plan, run, transition, and close projects and services using practical PMP and ITIL 4 SOPs. Use when a user needs project delivery, customer-management, service-operations, change, incident, handover, or lifecycle governance guidance; not for a purely technical implementation without delivery or service-management needs."
+description: "运用 PMP 和 ITIL Foundation 指导日常项目交付、客户沟通和服务运营。遇到进度偏差、报表与客户体验不符、多个项目争用资源、需求变更、发版故障或上线交接时，用它判断下一步怎么做、用什么工具、谁来决定以及怎样回复客户。适用于从立项到收尾的管理决策；纯技术实现、文字编辑和简单计算通常可直接处理。"
 ---
 
 # PMP & ITIL Delivery SOP
@@ -18,6 +18,8 @@ Identify the management question and, where useful, classify it as a risk, issue
 Start with what the user can do now. State which facts support it. Describe unverified impact, ownership, recovery times and approvals as open questions. In a customer update, report observed symptoms, the action under way and the next update trigger. On follow-up, use the newly confirmed facts to revise the decision explicitly.
 
 - For a service interruption, verify recovery on the affected business journey with the service owner before closure. Track recurring causes, owners and follow-up in a linked problem record.
+- **指标口径与客户体验。** 用指标判断服务是否改善、试点能否推广或是否调整排班时，先确认业务目标、数据来源、比较周期、统计对象和排除项。比时长要对齐起止点和暂停计时规则；比比例要核对分子、分母及业务量。口径变过时，抽取可追溯的原始记录，按同一规则重算，并核对客户实际经历的端到端耗时或结果。数据不足时，说明当前能确定什么、谁去补证、何时更新，再决定是否调整目标或承诺。
+- **跨项目资源冲突。** 两项工作争用同一人员、环境或窗口时，先和双方确认不可替代的环节、必须占用的时段及已对外承诺的约束。比较错峰、缩短占用或替代资源对两个项目的影响。若双方权限内仍无法协调，带着选项、影响和建议，请有跨项目优先级决定权的人裁决。决定前只向各方约定下次确认节点；决定后记录资源归属、时段和责任人，分别更新受影响的客户或团队。
 - For scope requests, check the agreement and acceptance criteria before classifying the work. Restore omitted commitments to the delivery plan. Route proposed changes to agreed scope or dates to the authorized decision maker.
 - For a delayed activity, check dependencies, calendars, competing paths and resources. When these are stable and total float is known, subtract the delay from the original float and state the resulting finish forecast.
 - For a batch release, record common information once and link each change to its artifact and rollback evidence. Compare the expected manifest against the actual deployable artifact and verify the source of production configuration. Assess blast radius and recovery readiness before recommending release. Isolate a risky item only if dependencies allow the rest to ship independently; obtain sign-off from the designated change authority.
